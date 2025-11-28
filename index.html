@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <header>
+    <div class="nav-container">
+      <div class="logo">
+        <span>SDEC</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#popular-courses">Courses</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#why-us">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="btn-login">Login</button>
+    </div>
+  </header>
+ <main>
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span>🔥</span> Learn anything, anytime, anywhere
+        </div>
+        <h1>Upgrade your skills with SDEC.</h1>
+        <p>
+          Join with thousands of learners and access expert-led courses,
+          hands-on projects, and certificates to boost your career.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary">
+            Get Started
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Students learning online"
+        />
+      </div>
+    </section>
+    <section id="popular-courses">
+      <div class="section-header">
+        <h2 class="section-title">Popular Courses</h2>
+         </div>
+      <div class="courses-grid">
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Web development"
+          />
+          <div class="course-content">
+            <h3 class="course-title"> Web Development</h3>
+            <p class="course-instructor">By Alex Johnson</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★☆ 4.5</span>
+              <span>24h · All levels</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Data science"
+          />
+          <div class="course-content">
+            <h3 class="course-title">Data Science</h3>
+            <p class="course-instructor">By Dr. Sophia Lee</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★★ 4.8</span>
+              <span>32h · Intermediate</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/1181534/pexels-photo-1181534.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Design"
+          />
+          <div class="course-content">
+            <h3 class="course-title">UI / UX Design </h3>
+            <p class="course-instructor">By Maria Garcia</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★☆ 4.4</span>
+              <span>18h · Beginner</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Marketing"
+          />
+          <div class="course-content">
+            <h3 class="course-title">Digital Marketing </h3>
+            <p class="course-instructor">By Daniel Smith</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★★ 4.7</span>
+              <span>20h · All levels</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Personal development"
+          />
+          <div class="course-content">
+            <h3 class="course-title">Productivity & Personal Growth</h3>
+            <p class="course-instructor">By Dr. Emma Patel</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★☆ 4.3</span>
+              <span>10h · Beginner</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+        <article class="course-card">
+          <img
+            src="https://images.pexels.com/photos/1181528/pexels-photo-1181528.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Cloud computing"
+          />
+          <div class="course-content">
+            <h3 class="course-title">Cloud Computing with AWS</h3>
+            <p class="course-instructor">By Kevin Brown</p>
+            <div class="course-meta">
+              <span class="course-rating">★★★★★ 4.9</span>
+              <span>28h · Advanced</span>
+            </div>
+            <button>Enroll Now</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="categories">
+      <div class="section-header">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">
+          Choose a category to start learning from curated paths and expert-led
+          classes.
+        </p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-icon">💻</div>
+          <div class="category-info">
+            <h3>Web Development</h3>
+            <p>Frontend, backend, full-stack & more.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">📊</div>
+          <div class="category-info">
+            <h3>Data Science</h3>
+            <p>Machine learning, analytics, AI skills.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🎨</div>
+          <div class="category-info">
+            <h3>Design</h3>
+            <p>UI/UX, graphic design, motion.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">📣</div>
+          <div class="category-info">
+            <h3>Marketing</h3>
+            <p>SEO, social media, branding.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🌱</div>
+          <div class="category-info">
+            <h3>Personal Development</h3>
+            <p>Productivity, leadership, mindset.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">💼</div>
+          <div class="category-info">
+            <h3>Business & Finance</h3>
+            <p>Entrepreneurship, investing, MBA topics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+          <section id="why-us">
+  <h2>Why Choose Us</h2>
+
+  <div class="why-grid">
+    <article class="why-card why-expert">
+      <h3>Expert Instructors</h3>
+      <p>Learn from experienced mentors who guide you step by step.</p>
+    </article>
+
+    <article class="why-card why-lifetime">
+      <h3>Lifetime Access</h3>
+      <p>Revisit lessons anytime and learn at your own pace.</p>
+    </article>
+
+    <article class="why-card why-affordable">
+      <h3>Affordable Prices</h3>
+      <p>Gain premium knowledge without stretching your budget.</p>
+    </article>
+
+    <article class="why-card why-certificate">
+      <h3>Certificate of Completion</h3>
+      <p>Showcase your skills with a shareable course certificate.</p>
+    </article>
+  </div>
+</section>
+<section class="testimonials">
+  <h2>What Our Students Say</h2>
+
+  <div class="slider">
+    <input type="radio" name="testimonial" id="t-1" checked>
+    <input type="radio" name="testimonial" id="t-2">
+    <input type="radio" name="testimonial" id="t-3">
+
+    <div class="testimonials-wrapper">
+      <article class="testimonial-card card-1">
+        <div class="avatar">
+          <img src=https://img.freepik.com/premium-photo/student-photo_403587-296.jpg?w=2000 alt="User 1">
+        </div>
+        <h3>Jane Doe</h3>
+        <p class="review">
+          This platform made learning so easy. The lessons are clear and the projects are practical.
+        </p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="testimonial-card card-2">
+        <div class="avatar">
+          <img src=https://junior.scholastic.com/content/dam/classroom-magazines/junior-scholastic/issues/2018-19/042219/should-you-be-able-to-choose-which-books-you-read-in-school/JS-042219-Debate-PO.jpg alt="User 2">
+        </div>
+        <h3>John Smith</h3>
+        <p class="review">
+          Great instructors and well-structured content. I landed my first job after this course.
+        </p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="testimonial-card card-3">
+        <div class="avatar">
+          <img src=https://img.freepik.com/premium-photo/successful-indian-young-woman-student-freelancer-using-laptop-watching-webinars-working-remotely-elearning-ecommerce-online-isolated-white-background-generative-ai_117038-5438.jpg?w=2000 alt="User 3">
+        </div>
+        <h3>Emily Clark</h3>
+        <p class="review">
+          I love the lifetime access. I can always come back and refresh my knowledge.
+        </p>
+        <div class="stars">★★★★★</div>
+      </article>
+    </div>
+    <div class="slider-dots">
+      <label for="t-1"></label>
+      <label for="t-2"></label>
+      <label for="t-3"></label>
+    </div>
+  </div>
+</section>
+<section class="courses-table">
+  <h2>Our Courses</h2>
+  
+  <table class="courses">
+    <thead>
+      <tr>
+        <th rowspan="2">Course</th>
+        <th colspan="3">Details</th>
+      </tr>
+      <tr>
+        <th>Duration</th>
+        <th>Price</th>
+        <th>Level</th>
+      </tr>
+    </thead>
+    
+    <tbody>
+      <tr class="table-row">
+        <td>Web Development Bootcamp</td>
+        <td>12 weeks</td>
+        <td>₹9,999</td>
+        <td>Beginner</td>
+      </tr>
+      
+      <tr class="table-row">
+        <td>Advanced JavaScript</td>
+        <td>8 weeks</td>
+        <td>₹7,499</td>
+        <td>Intermediate</td>
+      </tr>
+      
+      <tr class="table-row">
+        <td>React & Next.js Mastery</td>
+        <td>10 weeks</td>
+        <td>₹12,999</td>
+        <td>Advanced</td>
+      </tr>
+      
+      <tr class="table-row">
+        <td>Full Stack Developer</td>
+        <td>24 weeks</td>
+        <td>₹19,999</td>
+        <td>All Levels</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section class="media-section">
+  <h2>Learning Resources</h2>
+  
+  <div class="media-grid">
+    <article class="media-item video-tutorial">
+      <h3>HTML/CSS Tutorial</h3>
+      <iframe 
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+        title="HTML/CSS Fundamentals Tutorial"
+        frameborder="0" 
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </article>
+    <article class="media-item audio-clip">
+      <h3>Intro to Web Development</h3>
+      <audio controls preload="metadata">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </article>
+    <article class="media-item sample-video">
+      <h3>Responsive Design Demo</h3>
+      <video controls preload="metadata" poster="https://via.placeholder.com/640x360/3b82f6/ffffff?text=Responsive+Demo">
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+    </article>
+  </div>
+</section>
+
+    <section id="contact">
+  <div class="contact-container">
+    <h2>Get In Touch</h2>
+    
+    <form class="contact-form" novalidate>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input 
+            type="text" 
+            id="full-name" 
+            name="full-name"
+            required 
+            minlength="2" 
+            maxlength="50"
+            pattern="[A-Za-z\s]{2,50}"
+            placeholder="Enter your full name">
+          <span class="error-message">Name must be 2-50 characters</span>
+        </div>
+
+       
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email"
+            required 
+            placeholder="your@email.com">
+          <span class="error-message">Please enter a valid email</span>
+        </div>
+
+     
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input 
+            type="tel" 
+            id="phone" 
+            name="phone"
+            required
+            pattern="[0-9]{10}"
+            placeholder="1234567890">
+          <span class="error-message">Phone must be 10 digits</span>
+        </div>
+
+       
+        <div class="form-group">
+          <label for="category">Select Category</label>
+          <select id="category" name="category" required>
+            <option value="">Choose a category</option>
+            <option value="web-development">Web Development</option>
+            <option value="javascript">JavaScript</option>
+            <option value="react">React</option>
+            <option value="fullstack">Full Stack</option>
+          </select>
+        </div>
+
+
+        <div class="form-group radio-group">
+          <label>Course Type</label>
+          <div class="radio-options">
+            <label class="radio-label">
+              <input type="radio" name="course-type" value="free" required> Free
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="course-type" value="paid" required> Paid
+            </label>
+          </div>
+          <span class="error-message">Please select course type</span>
+        </div>
+
+       
+        <div class="form-group full-width">
+          <label for="message">Your Message</label>
+          <textarea 
+            id="message" 
+            name="message"
+            required 
+            minlength="10" 
+            maxlength="500"
+            rows="5"
+            placeholder="Tell us more about your inquiry..."></textarea>
+          <span class="error-message">Message must be 10-500 characters</span>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            Subscribe to our newsletter
+          </label>
+        </div>
+
+        <div class="form-group full-width">
+          <button type="submit" class="submit-btn">
+            Send Message
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+<a href="#top" class="back-to-top" aria-label="Back to Top">&#8679;</a>
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  
+  <div class="faq-container">
+    <details class="faq-item">
+      <summary>How long do courses take to complete?</summary>
+      <div class="faq-content">
+        <p>Most courses range from 4-12 weeks depending on the level and topic. You can learn at your own pace with lifetime access to all materials.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Do I get a certificate after completion?</summary>
+      <div class="faq-content">
+        <p>Yes! Every course includes a verifiable Certificate of Completion that you can add to your LinkedIn profile or resume.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Is there a money-back guarantee?</summary>
+      <div class="faq-content">
+        <p>We offer a 30-day money-back guarantee. If you're not satisfied with your purchase, contact us and we'll refund your full payment.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I access courses on mobile devices?</summary>
+      <div class="faq-content">
+        <p>All courses are fully responsive and work perfectly on mobile, tablet, and desktop. Learn anywhere, anytime.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What payment methods do you accept?</summary>
+      <div class="faq-content">
+        <p>We accept all major credit/debit cards, PayPal, UPI, and bank transfers. Secure checkout powered by Stripe.</p>
+      </div>
+    </details>
+  </div>
+</section>
+ </main>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="logo">
+        <span>SDEC</span>
+      </div>
+
+    <nav class="footer-nav" aria-label="Quick Links">
+      <ul>
+        <li><a href="#popular-courses">Courses</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-social" aria-label="Social Media Links">
+      <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-copyright">
+    &copy; 2025 YourCompany. All rights reserved.
+  </div>
+</footer>
+</body></html>
