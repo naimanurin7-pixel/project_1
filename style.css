@@ -127,7 +127,7 @@
       transform: translateY(-2px);
       box-shadow: var(--shadow-soft);
     }
-/* ---------- MOBILE (max-width: 480px) ---------- */
+
 @media (max-width: 480px) {
 
   .nav-container {
@@ -153,7 +153,7 @@
   }
 }
 
-/* ---------- TABLET (481px – 768px) ---------- */
+
 @media (max-width: 768px) {
 
   .nav-container {
